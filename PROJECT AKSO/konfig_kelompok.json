@@ -1,0 +1,47 @@
+{
+  "kelompok": 5,
+  "anggota": [
+    [
+      "Bunga Anggrainni",
+      "26031554122Anjar Dwi Kusuma",
+      "26031554032Selvya Ellen Anggraina",
+      "26031554044"
+    ]
+  ],
+  "konfig": {
+    "seed": 5576,
+    "n_file": 297,
+    "delay_ms": [
+      70,
+      250
+    ],
+    "ukuran_kb": [
+      50,
+      190
+    ],
+    "n_gambar": 750,
+    "sisi_gambar": 79,
+    "ambang": 240,
+    "worker": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "ulangan": 5,
+    "metode_start": "spawn",
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "227c22d8",
+  "spek": {
+    "python": "3.12.3",
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "cpu_logis": 8,
+    "cpu_fisik": 4,
+    "ram_gb": 3.8,
+    "gil_aktif": true
+  }
+}

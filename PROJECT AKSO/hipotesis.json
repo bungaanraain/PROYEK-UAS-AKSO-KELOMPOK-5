@@ -1,0 +1,41 @@
+{
+  "waktu": "2026-12-09T19:20:14",
+  "sidik": "33e0ea952d4c",
+  "hipotesis": {
+    "W1-V2": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 1.2,
+      "alasan": "Threading membantu mengurangi waktu tunggu pada operasi I/O-bound meskipun kinerjanya dibatasi oleh GIL Python"
+    },
+    "W1-V3": {
+      "prediksi": "lebih lambat",
+      "speedup_4_worker": 0.8,
+      "alasan": "Multiprocessing dengan 1 worker justru menambah overhead pembuatan proses baru tanpa memberikan keuntungan paralelisme."
+    },
+    "W1-V4": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 1.5,
+      "alasan": "Asyncio sangat efisien untuk menangani operasi asynchronous pada single thread untuk tugas yang banyak menunggu I/O"
+    },
+    "W2-V2": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 1.6,
+      "alasan": "Penambahan worker pada threading meningkatkan konkurensi I/O, namun tetap dibatasi oleh Global Interpreter Lock (GIL)"
+    },
+    "W2-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 1.8,
+      "alasan": "Multiprocessing dengan 2 worker dapat memanfaatkan multi-core CPU secara fisik untuk membagi beban tugas CPU-bound"
+    },
+    "W2-V4a": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 2.0,
+      "alasan": "Coroutines bekerja secara non-blocking sehingga sangat optimal untuk menangani operasi I/O paralel secara bersamaan."
+    },
+    "W2-V4b": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 1.9,
+      "alasan": "Process pool mendistribusikan eksekusi tugas ke beberapa proses secara terstruktur dan efisien"
+    }
+  }
+}
